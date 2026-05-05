@@ -1,0 +1,136 @@
+body{
+    text-align: center;
+    background-color: blanchedalmond;
+    padding: 0;
+    margin: 0;
+    margin-top: 175px; /* FIXED: Added px */
+}
+
+h1{
+    color: aquamarine;
+}
+
+.container{
+    border-radius: 1rem;
+    border: 1px solid gray;
+    height: auto; /* Better for content */
+    width: 370px; /* Adjusted for better visibility */
+    margin-bottom: auto; /* Center the container itself */
+    margin-left: 575px;
+    gap: 2px;
+}
+
+#btn {
+    height: 40px;
+    width: 200px;
+    background-color: rgb(190, 162, 217);
+    border-radius: 0.8rem;
+    border: 0;
+    box-shadow: 1rem;
+    margin-bottom: 20px;
+}
+
+#btn:hover{
+    border: 1px solid black;
+}
+
+form{
+    padding-bottom: 15px;
+}
+
+#icon{
+    margin: 0.6rem;
+    border-radius: 0.1rem;
+}
+
+/* Add this to your style.css */
+.ToFrom {
+    display: flex;
+    justify-content: center; /* Center the whole group */
+    align-items: center; /* Vertically align flags and dropdowns */
+    gap: 3px; /* Space between items */
+    margin-bottom: 1px;
+}
+
+/* Optional: style select to look better */
+.ToFrom select {
+    padding: 1px;
+    border-radius: 5px;
+}
+
+#to{
+    height: 31px;
+    width: 80px;
+    border: none;
+}
+
+#from{
+    height: 20px;
+    width: 80px;
+    border: none;
+}
+
+select{
+    width: 5rem;
+    border: none;
+}
+
+#before{
+    border-radius: 0.8rem;
+}
+
+#after{
+    border-radius: 0.8rem;
+}
+
+.to-img{
+   height: 5vh; 
+   width: 20vh;
+   border: 1px solid grey;
+   border-radius: 0.5rem;
+   background-color: white;
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: center;
+   gap: 0.5rem;
+}
+
+.from-img{
+   height: 5vh; 
+   width: 20vh;
+   border: 1px solid grey;
+   border-radius: 0.5rem;
+   background-color: white;
+   display: flex;
+   flex-direction: row;
+   justify-content: center;
+   align-items: center;
+   gap: 0.5rem;
+}
+
+.MSG{
+    margin: 0;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+    margin-right: 13rem;
+    margin-left: 0.9rem;
+}
+
+#f{
+    margin: 0;
+    margin-left: 1rem;
+}
+
+#t{
+    margin: 0;
+    font-size: 15px;
+    font-family: fangsong;
+}
+
+.ft{
+    display: flex;
+}
+
+
+
